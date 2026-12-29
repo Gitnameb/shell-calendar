@@ -1,31 +1,35 @@
-# Shell Calendar pages
+# Shell Calendar
 
-The two public pages that Google asks for to publish an application that uses Google Calendar: a home page and a privacy policy. They are for those who
-link Google Calendar to the shell with a key of their own, so that Google does not ask to link it again every 7 days.
+How to link Google Calendar to a personal desktop shell for Linux, with a free key of your own, and the two public pages that Google asks for.
 
-To use them, make your own copy, as Google wants the pages to belong to whoever publishes the application:
+- **[Step-by-step guide](docs/google-calendar.md)**: create the key, link the account, what to do if something fails, and how to remove it all.
+- **[Home page](index.html)** and **[privacy policy](privacy.html)**: Google requires them to publish the application, which is what keeps the permission from
+  expiring every 7 days.
 
-1. Press **Fork**.
-2. In your copy: **Settings** → **Pages** → **Deploy from a branch** → `main`, `/ (root)` → **Save**.
-3. In a few minutes they are at `https://YOUR-USER.github.io/REPOSITORY/` and `https://YOUR-USER.github.io/REPOSITORY/privacy.html`.
-4. In Google Cloud, open [Branding](https://console.cloud.google.com/auth/branding) and fill in the home page, the privacy policy and, as authorized
-   domain, `YOUR-USER.github.io`.
+## Use the pages for your own application
 
-The name of your application in Google should be the one in the pages. If you change what the shell does with the data, change the privacy policy too.
-Never add the key (`client_secret….json`) to this repository.
+Google wants the pages to belong to whoever publishes the application, so make your own copy: press **Fork** and, in it, **Settings** → **Pages** →
+**Deploy from a branch** → `main`, `/ (root)` → **Save**. They work without changing anything; the guide tells what to write in Google
+[afterwards](docs/google-calendar.md#for-it-not-to-expire-every-7-days).
+
+If you change what the shell does with the data, change the privacy policy too. **Never add the key** (`client_secret….json`) to this repository.
+
+The shell itself is not published yet. This is a personal project, not a product of Google.
 
 ## En español
 
-Las dos páginas públicas que pide Google para publicar una aplicación que usa Google Calendar: una de inicio y una política de privacidad. Son para quien
-vincula Google Calendar a la shell con su propia llave, y evitan que Google pida vincularlo otra vez cada 7 días.
+Cómo vincular Google Calendar a una shell de escritorio personal para Linux, con una llave propia y gratuita, y las dos páginas públicas que pide Google.
 
-Para usarlas, haz tu propia copia, porque Google quiere que las páginas sean de quien publica la aplicación:
+- **[Guía paso a paso](docs/google-calendar.es.md)**: crear la llave, vincular la cuenta, qué hacer si algo falla y cómo quitarlo todo.
+- **[Página de inicio](index.html)** y **[política de privacidad](privacy.html)**: Google las exige para publicar la aplicación, que es lo que evita que el
+  permiso caduque cada 7 días.
 
-1. Pulsa **Fork**.
-2. En tu copia: **Settings** → **Pages** → **Deploy from a branch** → `main`, `/ (root)` → **Save**.
-3. En unos minutos están en `https://TU-USUARIO.github.io/REPOSITORIO/` y `https://TU-USUARIO.github.io/REPOSITORIO/privacy.html`.
-4. En Google Cloud, abre [Desarrollo de la marca](https://console.cloud.google.com/auth/branding) y rellena la página principal, la política de privacidad
-   y, como dominio autorizado, `TU-USUARIO.github.io`.
+### Usar las páginas para tu propia aplicación
 
-El nombre de tu aplicación en Google debería ser el de las páginas. Si cambias lo que la shell hace con los datos, cambia también la política de privacidad.
-Nunca subas la llave (`client_secret….json`) a este repositorio.
+Google quiere que las páginas sean de quien publica la aplicación, así que haz tu copia: pulsa **Fork** y, en ella, **Settings** → **Pages** →
+**Deploy from a branch** → `main`, `/ (root)` → **Save**. Sirven sin cambiar nada; la guía dice qué poner
+[después en Google](docs/google-calendar.es.md#que-no-caduque-cada-7-días).
+
+Si cambias lo que la shell hace con los datos, cambia también la política de privacidad. **Nunca subas la llave** (`client_secret….json`) a este repositorio.
+
+La shell todavía no está publicada. Es un proyecto personal, no un producto de Google.
